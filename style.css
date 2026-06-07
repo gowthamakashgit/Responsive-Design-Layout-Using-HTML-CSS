@@ -5,48 +5,38 @@
 }
 body{
     height: 100vh;
-    border: 1px solid black;
 }
 h1{
     text-align: center;
     margin: 20px;
 }
+h3{
+    text-align: center;
+    margin-bottom: 10px;
+}
 .container{
     display: flex;
-    justify-content:Space-around;
-    align-items: center;
     flex-direction: row;
+    justify-content: center;
+    align-items: center;
 }
 .box{
     border: 1px solid black;
     margin: 5px;
     padding: 20px;
-    height: 150px;
     background-color: lightgray;
+    text-align: justify;
 }
-@media (max-width: 1130px) {
-    .box{
-        height:175px;
-    }
-}
-@media (max-width: 965px) {
+@media (max-width: 820px) {
     .container{
         flex-direction: column;
-        height: 50%;
-    }
-}  
-@media (max-width: 360px) {
-    .box{
-        font-size: 16px;
     }
 }
-@media (max-width: 320px) {
+@media (max-width: 576px) {
+    h1{
+        font-size: 20px;
+    }
     .box{
         font-size: 12px;
-    }
-}
-@media (max-width: 220px) {
-    .box{
-        font-size: 10px;
     }
 }
